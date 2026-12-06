@@ -80,7 +80,7 @@ The final prompt provides detailed instructions about the explosion, camera fram
 
 **AI Video Generation Tool:** Sora / Stable Video Diffusion
 
-**Video File:** `earth_explosion.mp4`
+**Video File:** 
 
 Upload the generated MP4 video into the same GitHub repository folder as the README file.
 
